@@ -7,7 +7,7 @@ This file is the project's committed home for project-intrinsic agent knowledge:
 ## Project
 
 Personal portfolio site for balbader.com: a single-page landing at `/`.
-Stack: Next.js 16 App Router (Turbopack), React 19, TypeScript strict, Tailwind CSS v4, shadcn/ui (new-york, Radix), GSAP.
+Stack: Next.js 16 App Router (Turbopack), React 19, TypeScript strict, Tailwind CSS v4, shadcn/ui (new-york, Radix). GSAP and three.js are installed but not used by the page.
 
 ## Commands
 
@@ -15,12 +15,12 @@ Stack: Next.js 16 App Router (Turbopack), React 19, TypeScript strict, Tailwind 
 - `pnpm install --frozen-lockfile`
 - `pnpm dev`: dev server on http://localhost:3000
 - `pnpm build`: production build. Works without any env vars.
-- `pnpm lint`: ESLint (flat config, `eslint-config-next`). It currently exits 1 with existing errors in `src/components/ui/sidebar.tsx` and `ContactSection.tsx`. Make sure you add no new errors.
+- `pnpm lint`: ESLint (flat config, `eslint-config-next`). It currently exits 1 with existing errors in `src/components/ui/sidebar.tsx`. Make sure you add no new errors.
 - There is no test suite and no formatter config.
 
 ## Layout
 
-- `src/app/`: `page.tsx` (home, client component that registers GSAP ScrollTrigger and animates `.fade-in-up` elements), `globals.css` (Tailwind v4 theme tokens; there is no `tailwind.config`).
+- `src/app/`: `page.tsx` (home, a server component with no animation), `not-found.tsx`, `globals.css` (Tailwind v4 theme tokens, neutral in both themes; there is no `tailwind.config`).
 - `src/components/home/<section>/` and `src/components/navigation/`: hand-written site sections (PascalCase files).
 - `src/components/ui/`: shadcn primitives, vendored generator output (kebab-case files). Prefer re-adding them over hand-editing.
 - Import alias `@/*` maps to `src/*`. Aliases for new shadcn components are in `components.json`.
