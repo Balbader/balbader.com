@@ -1,6 +1,11 @@
 import { Badge } from "@/components/ui/badge";
 
 const skills = [
+  "Energy management",
+  "Energy optimisation",
+  "Demand flexibility",
+  "TURPE",
+  "ISO 27001",
   "Mastra.ai",
   "Next.js",
   "React",
