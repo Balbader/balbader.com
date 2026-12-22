@@ -1,5 +1,9 @@
 const schools = [
-  { name: "42 Paris", degree: "Master’s degree, Computer Science", dates: "2022 – 2028" },
+  {
+    name: "42 Paris",
+    degree: "Master’s degree, Computer Science",
+    dates: "2022 – 2026",
+  },
   {
     name: "The Hacking Project",
     degree: "Full-stack and front-end web development bootcamps",
