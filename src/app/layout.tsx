@@ -9,9 +9,9 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "Basil Al Bader — AI and full-stack developer",
+  title: "Basil Al Bader — VP, Infrastructure and Core Engineering at TIEC",
   description:
-    "Basil Al Bader builds AI-driven web applications and agents with Next.js, TypeScript and Mastra.ai.",
+    "Basil Al Bader leads infrastructure and core engineering at TIEC, The Intelligent Energy Company, in Paris.",
 };
 
 export default function RootLayout({

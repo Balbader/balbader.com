@@ -10,6 +10,8 @@ const skills = [
   "Node.js",
   "PostgreSQL",
   "Docker",
+  "Google Cloud",
+  "Solana",
 ];
 
 export default function SkillsAndTechnologySection() {

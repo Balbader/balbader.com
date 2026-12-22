@@ -17,7 +17,7 @@ export default function Hero() {
         Basil Al Bader
       </h1>
       <p className="mb-8 text-lg text-muted-foreground">
-        AI, full-stack development and system design.
+        VP, Infrastructure and Core Engineering at TIEC, Paris.
       </p>
       <div className="flex flex-wrap gap-3">
         <Button variant="outline" asChild>
