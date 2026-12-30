@@ -6,7 +6,7 @@ This file is the project's committed home for project-intrinsic agent knowledge:
 
 ## Project
 
-Personal portfolio site for balbader.com: a single-page landing at `/`.
+Personal portfolio site for balbader.com: a single-page landing, in English at `/` and in French at `/fr`.
 Stack: Next.js 16 App Router (Turbopack), React 19, TypeScript strict, Tailwind CSS v4, shadcn/ui (new-york, Radix). GSAP and three.js are installed but not used by the page.
 
 ## Commands
@@ -20,8 +20,8 @@ Stack: Next.js 16 App Router (Turbopack), React 19, TypeScript strict, Tailwind 
 
 ## Layout
 
-- `src/app/`: `page.tsx` (home, a server component with no animation), `not-found.tsx`, `globals.css` (Tailwind v4 theme tokens, neutral in both themes; there is no `tailwind.config`).
-- `src/components/home/<section>/` and `src/components/navigation/`: hand-written site sections (PascalCase files).
+- `src/app/`: `(en)/` and `(fr)/fr/`, one root layout per language so `<html lang>` is right; both render `src/components/home/HomePage.tsx` (a server component with no animation). `globals.css` (Tailwind v4 theme tokens, neutral in both themes; there is no `tailwind.config`).
+- `src/components/home/<section>/` and `src/components/navigation/`: hand-written site sections (PascalCase files). Each section holds its own `en` and `fr` text: change both together.
 - `src/components/ui/`: shadcn primitives, vendored generator output (kebab-case files). Prefer re-adding them over hand-editing.
 - Import alias `@/*` maps to `src/*`. Aliases for new shadcn components are in `components.json`.
 

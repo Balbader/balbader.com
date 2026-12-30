@@ -6,7 +6,7 @@ import { useTheme } from "next-themes"
 import { Button } from "@/components/ui/button"
 
 // A single button instead of a light/dark/system menu: the menu pulled ~120 KB of Radix JS.
-export function ModeToggle() {
+export function ModeToggle({ label }: { label: string }) {
   const { resolvedTheme, setTheme } = useTheme()
 
   return (
@@ -17,7 +17,7 @@ export function ModeToggle() {
     >
       <Sun className="h-[1.2rem] w-[1.2rem] scale-100 rotate-0 transition-all motion-reduce:transition-none dark:scale-0 dark:-rotate-90" />
       <Moon className="absolute h-[1.2rem] w-[1.2rem] scale-0 rotate-90 transition-all motion-reduce:transition-none dark:scale-100 dark:rotate-0" />
-      <span className="sr-only">Toggle theme</span>
+      <span className="sr-only">{label}</span>
     </Button>
   )
 }

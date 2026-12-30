@@ -1,13 +1,25 @@
 import Image from "next/image";
 import { Github, Linkedin } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import type { Lang } from "@/lib/lang";
 
-export default function Hero() {
+const text = {
+  en: {
+    alt: "Portrait of Basil Al Bader",
+    role: "VP, Infrastructure and Core Engineering at TIEC, Paris.",
+  },
+  fr: {
+    alt: "Portrait de Basil Al Bader",
+    role: "VP Infrastructure et Core Engineering chez TIEC, Paris.",
+  },
+};
+
+export default function Hero({ lang }: { lang: Lang }) {
   return (
     <section className="mx-auto max-w-2xl px-6 pt-16 pb-16 md:pt-24">
       <Image
         src="/pro-profile-pic.png"
-        alt="Portrait of Basil Al Bader"
+        alt={text[lang].alt}
         width={96}
         height={96}
         loading="eager"
@@ -17,7 +29,7 @@ export default function Hero() {
         Basil Al Bader
       </h1>
       <p className="mb-8 text-lg text-muted-foreground">
-        VP, Infrastructure and Core Engineering at TIEC, Paris.
+        {text[lang].role}
       </p>
       <div className="flex flex-wrap gap-3">
         <Button variant="outline" asChild>
