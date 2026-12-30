@@ -4,8 +4,10 @@ export default function AboutSection() {
       <h2 className="mb-6 text-2xl font-semibold tracking-tight">About</h2>
       <div className="space-y-4 text-lg leading-relaxed text-muted-foreground">
         <p>
-          I’m VP of Infrastructure and Core Engineering at TIEC, The Intelligent
-          Energy Company, in Paris. We build AI that helps commercial and
+          Currently officiating as VP, Infrastructure and Core Engineering at
+          TIEC, The Intelligent Energy Company, in Paris. I'm responsible for
+          the long-term soundness of the platform through which we bring
+          artificial intelligence to the energy industry: helping commercial and
           industrial sites understand, simulate and reduce their energy costs.
         </p>
         <p>
