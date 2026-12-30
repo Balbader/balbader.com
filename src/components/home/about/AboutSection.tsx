@@ -12,9 +12,9 @@ const text = {
   fr: {
     heading: "À propos",
     paragraphs: [
-      "Je suis actuellement VP Infrastructure et Core Engineering chez TIEC, The Intelligent Energy Company, à Paris. Je suis responsable de la solidité à long terme de la plateforme grâce à laquelle nous apportons l’intelligence artificielle au secteur de l’énergie\u00a0: aider les sites tertiaires et industriels à comprendre, simuler et réduire leurs coûts énergétiques.",
-      "Auparavant, j’étais CTO de Serotonyn, une plateforme de santé préventive fondée sur l’IA, et entrepreneur en résidence à Station F.",
-      "Je suis venu au logiciel par la musique. J’ai étudié l’interprétation jazz à Berklee, cofondé la startup de streaming musical Chords.io à Boston, puis je me suis reconverti comme ingénieur à The Hacking Project et à 42 Paris.",
+      "Je suis VP Infrastructure et Core Engineering chez TIEC (The Intelligent Energy Company), à Paris. Je veille à la solidité à long terme de notre plateforme, qui met l’intelligence artificielle au service du secteur de l’énergie\u00a0: elle aide les sites tertiaires et industriels à comprendre, à simuler et à réduire leurs coûts énergétiques.",
+      "Auparavant, j’ai été CTO de Serotonyn, une plateforme de santé préventive fondée sur l’IA, et entrepreneur en résidence à Station F.",
+      "Je suis venu au logiciel par la musique. Après des études de jazz à Berklee, j’ai cofondé à Boston Chords.io, une start-up de streaming musical, puis je me suis reconverti dans l’ingénierie logicielle en me formant à The Hacking Project et à 42 Paris.",
     ],
   },
 };
